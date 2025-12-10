@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Virtual environments
+/venv
+/env
+.venv
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+.env.local
+
+# Spark
+/.spark
+/metastore_db
+Spark-Warehouse/
+
+# Testing
+.pytest_cache/
+
+# Generated output (can be excluded if not needed in repo, but typically you'd track structure)
+/output/
