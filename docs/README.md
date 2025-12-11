@@ -64,3 +64,5 @@ The pipeline adds the boolean column **`is_business_logic_valid`** by checking f
   * A referral is marked **TRUE (Valid)** if it meets one of the explicit valid conditions (e.g., successful with all 10 checks met, or pending with no reward value).
   * A referral is marked **FALSE (Invalid/Suspect)** if it violates any of the five invalid rules (e.g., transaction occurred before referral creation, or high reward assigned to a non-'Berhasil' status).
   * Any referral not explicitly defined as VALID is treated as **FALSE** by default to ensure stringent fraud detection.
+
+### <p align="right">– By Gautham T.</p>
